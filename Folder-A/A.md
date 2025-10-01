@@ -3,3 +3,5 @@
 <!-- original title: "Title A" removed -->
 
 <!-- original title: "Header A" removed -->
+
+Here is an image: ![some image](.assets/image.jpg)
